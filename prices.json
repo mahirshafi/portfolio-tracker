@@ -1,24 +1,149 @@
 {
-  "updated": "2026-12-11T11:25:35.068570+00:00",
+  "updated": "2026-12-12T11:44:17.238294+00:00",
   "prices": {
-    "EMAT": {
-      "price": 0.681,
-      "name": "Evolution Metals & Technologies",
+    "TSM": {
+      "price": 330.970001,
+      "name": "Taiwan Semiconductor Manufactur",
+      "ok": true
+    },
+    "GGG": {
+      "price": 70.209999,
+      "name": "Graco Inc.",
+      "ok": true
+    },
+    "PG": {
+      "price": 173.059998,
+      "name": "Procter & Gamble Company (The)",
+      "ok": true
+    },
+    "AMBP": {
+      "price": 4.44,
+      "name": "Ardagh Metal Packaging S.A.",
+      "ok": true
+    },
+    "RTX": {
+      "price": 206.039993,
+      "name": "RTX Corporation",
       "ok": true
     },
     "CWBC": {
-      "price": 22.530001,
+      "price": 22.139999,
       "name": "Community West Bancshares",
       "ok": true
     },
+    "RDVT": {
+      "price": 65.889999,
+      "name": "Red Violet, Inc.",
+      "ok": true
+    },
+    "CTRE": {
+      "price": 38.91,
+      "name": "CareTrust REIT, Inc.",
+      "ok": true
+    },
+    "TRV": {
+      "price": 379.679993,
+      "name": "The Travelers Companies, Inc.",
+      "ok": true
+    },
+    "DHR": {
+      "price": 222.369995,
+      "name": "Danaher Corporation",
+      "ok": true
+    },
+    "EMAT": {
+      "price": 0.643,
+      "name": "Evolution Metals & Technologies",
+      "ok": true
+    },
+    "SKY": {
+      "price": 99.489998,
+      "name": "Champion Homes, Inc.",
+      "ok": true
+    },
+    "RKLB": {
+      "price": 55.84,
+      "name": "Rocket Lab Corporation",
+      "ok": true
+    },
+    "NDAQ": {
+      "price": 111.330002,
+      "name": "Nasdaq, Inc.",
+      "ok": true
+    },
+    "DGX": {
+      "price": 264.440002,
+      "name": "Quest Diagnostics Incorporated",
+      "ok": true
+    },
+    "FWONA": {
+      "price": 109.849998,
+      "name": "Liberty Media Corporation - Ser",
+      "ok": true
+    },
+    "INDB": {
+      "price": 72.550003,
+      "name": "Independent Bank Corp.",
+      "ok": true
+    },
+    "PLD": {
+      "price": 125.279999,
+      "name": "Prologis, Inc.",
+      "ok": true
+    },
     "PEP": {
-      "price": 134.169998,
+      "price": 133.970001,
       "name": "Pepsico, Inc.",
       "ok": true
     },
-    "TDS": {
-      "price": 33.360001,
-      "name": "Telephone and Data Systems, Inc",
+    "HBAN": {
+      "price": 12.64,
+      "name": "Huntington Bancshares Incorpora",
+      "ok": true
+    },
+    "WRB": {
+      "price": 73.279999,
+      "name": "W.R. Berkley Corporation",
+      "ok": true
+    },
+    "SEPN": {
+      "price": 48.34,
+      "name": "Septerna, Inc.",
+      "ok": true
+    },
+    "RJF": {
+      "price": 151.919998,
+      "name": "Raymond James Financial, Inc.",
+      "ok": true
+    },
+    "FULC": {
+      "price": 3.89,
+      "name": "Fulcrum Therapeutics, Inc.",
+      "ok": true
+    },
+    "MPLX": {
+      "price": 57.27,
+      "name": "MPLX LP",
+      "ok": true
+    },
+    "FBK": {
+      "price": 45.93,
+      "name": "FB Financial Corporation",
+      "ok": true
+    },
+    "FBIN": {
+      "price": 47.790001,
+      "name": "Fortune Brands Innovations, Inc",
+      "ok": true
+    },
+    "BRCB": {
+      "price": 10.68,
+      "name": "Black Rock Coffee Bar, Inc.",
+      "ok": true
+    },
+    "SIFY": {
+      "price": 12.25,
+      "name": "Sify Technologies Limited - Ame",
       "ok": true
     },
     "TMHC": {
@@ -27,143 +152,18 @@
       "ok": false
     },
     "FNB": {
-      "price": 15.54,
+      "price": 15.34,
       "name": "F.N.B. Corporation",
       "ok": true
     },
-    "INDB": {
-      "price": 74.019997,
-      "name": "Independent Bank Corp.",
-      "ok": true
-    },
-    "SIFY": {
-      "price": 12.16,
-      "name": "Sify Technologies Limited - Ame",
-      "ok": true
-    },
-    "DGX": {
-      "price": 265.940002,
-      "name": "Quest Diagnostics Incorporated",
-      "ok": true
-    },
-    "CTRE": {
-      "price": 38.400002,
-      "name": "CareTrust REIT, Inc.",
-      "ok": true
-    },
-    "MPLX": {
-      "price": 58.84,
-      "name": "MPLX LP",
-      "ok": true
-    },
-    "GGG": {
-      "price": 69.519997,
-      "name": "Graco Inc.",
-      "ok": true
-    },
-    "RDVT": {
-      "price": 69.360001,
-      "name": "Red Violet, Inc.",
-      "ok": true
-    },
-    "FULC": {
-      "price": 3.88,
-      "name": "Fulcrum Therapeutics, Inc.",
-      "ok": true
-    },
-    "FWONA": {
-      "price": 108.620003,
-      "name": "Liberty Media Corporation - Ser",
-      "ok": true
-    },
-    "DHR": {
-      "price": 222.149994,
-      "name": "Danaher Corporation",
-      "ok": true
-    },
-    "WRB": {
-      "price": 75.639999,
-      "name": "W.R. Berkley Corporation",
-      "ok": true
-    },
-    "TSM": {
-      "price": 324.26001,
-      "name": "Taiwan Semiconductor Manufactur",
-      "ok": true
-    },
-    "RKLB": {
-      "price": 56.669998,
-      "name": "Rocket Lab Corporation",
-      "ok": true
-    },
-    "FBK": {
-      "price": 46.970001,
-      "name": "FB Financial Corporation",
-      "ok": true
-    },
-    "PG": {
-      "price": 173.729996,
-      "name": "Procter & Gamble Company (The)",
-      "ok": true
-    },
-    "SEPN": {
-      "price": 48.189999,
-      "name": "Septerna, Inc.",
-      "ok": true
-    },
-    "AMBP": {
-      "price": 4.49,
-      "name": "Ardagh Metal Packaging S.A.",
-      "ok": true
-    },
-    "RJF": {
-      "price": 154.009995,
-      "name": "Raymond James Financial, Inc.",
-      "ok": true
-    },
-    "BRCB": {
-      "price": 10.57,
-      "name": "Black Rock Coffee Bar, Inc.",
-      "ok": true
-    },
-    "TRV": {
-      "price": 390.799988,
-      "name": "The Travelers Companies, Inc.",
-      "ok": true
-    },
-    "SKY": {
-      "price": 96.529999,
-      "name": "Champion Homes, Inc.",
-      "ok": true
-    },
-    "HBAN": {
-      "price": 13.54,
-      "name": "Huntington Bancshares Incorpora",
-      "ok": true
-    },
-    "PLD": {
-      "price": 124.540001,
-      "name": "Prologis, Inc.",
-      "ok": true
-    },
     "HMN": {
-      "price": 48.610001,
+      "price": 46.939999,
       "name": "Horace Mann Educators Corporati",
       "ok": true
     },
-    "NDAQ": {
-      "price": 112.169998,
-      "name": "Nasdaq, Inc.",
-      "ok": true
-    },
-    "FBIN": {
-      "price": 46.57,
-      "name": "Fortune Brands Innovations, Inc",
-      "ok": true
-    },
-    "RTX": {
-      "price": 204.720001,
-      "name": "RTX Corporation",
+    "TDS": {
+      "price": 33.5,
+      "name": "Telephone and Data Systems, Inc",
       "ok": true
     }
   }
